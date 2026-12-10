@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/* =================================
+   THEME VARIABLES
+================================= */
+
+:root {
+    color-scheme: light;
+
+    --background: #F8FAFC;
+    --surface: #FFFFFF;
+    --surface-raised: #F1F5F9;
+
+    --foreground: #0F172A;
+    --muted: #64748B;
+
+    --border: #E2E8F0;
+
+    --primary: #0891B2;
+    --primary-foreground: #FFFFFF;
+
+    --accent: #059669;
+}
+
+/* DARK THEME */
+
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --background: #0B1220;
+    --surface: #111C2E;
+    --surface-raised: #162238;
+
+    --foreground: #F1F5F9;
+    --muted: #94A3B8;
+
+    --border: #263449;
+
+    --primary: #22D3EE;
+    --primary-foreground: #083344;
+
+    --accent: #34D399;
+}
+
+/* =================================
+   TAILWIND THEME CONFIGURATION
+================================= */
+
+@theme inline {
+
+    /* Colors */
+
+    --color-background: var(--background);
+    --color-surface: var(--surface);
+    --color-surface-raised: var(--surface-raised);
+
+    --color-foreground: var(--foreground);
+    --color-muted: var(--muted);
+
+    --color-border: var(--border);
+
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+
+    --color-accent: var(--accent);
+
+    /* Typography */
+
+    --font-sans: "DM Sans", sans-serif;
+    --font-display: "Space Grotesk", sans-serif;
+
+    /* Border radius */
+
+    --radius-card: 1.25rem;
+
+    /* Shadows */
+
+    --shadow-card: 0 16px 40px rgb(0 0 0 / 0.18);
+}
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+
+    background-color: var(--background);
+    color: var(--foreground);
+
+    font-family: "DM Sans", sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+}
