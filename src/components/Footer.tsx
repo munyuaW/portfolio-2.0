@@ -3,6 +3,7 @@ import { FaGithub, FaWhatsapp } from "react-icons/fa";
 
 import Container from "./ui/Container";
 import { navigationItems } from "../data/navigationItems";
+import { profile } from "../data/profile";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -71,7 +72,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="mailto:mrmunyuajm@gmail.com"
+                href={`mailto:${profile.email}`}
                 aria-label="Send me an email"
                 className="text-muted transition-colors hover:text-primary">
                 <Mail size={21} />

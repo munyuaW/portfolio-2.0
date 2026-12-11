@@ -4,6 +4,7 @@ import { Mail, Send } from "lucide-react";
 import Container from "../components/ui/Container";
 import SectionHeading from "../components/SectionHeading";
 import SocialLinks from "../components/SocialLinks";
+import { profile } from "../data/profile";
 
 type FormStatus = "idle" | "loading" | "success" | "error";
 
@@ -100,9 +101,9 @@ export default function Contact() {
               <Mail className="text-primary" size={20} />
 
               <a
-                href="mailto:mrmunyuajm@gmail.com"
+                href={`mailto:${profile.email}`}
                 className="text-foreground hover:text-primary">
-                mrmunyuajm@gmail.com
+                {profile.email}
               </a>
             </div>
 
