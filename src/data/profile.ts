@@ -36,7 +36,7 @@ export const profile: Profile = {
   ],
 
   location: "Nakuru, Kenya",
-  email: "mrmunyuajm@gmail.com",
+  email: "wanyoikemunyua@gmail.com",
   whatsAppNumber: "254104669936",
 
   resumeUrl: "/resume.pdf",
