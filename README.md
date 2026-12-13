@@ -38,8 +38,8 @@ The project is also designed to be adapted as a portfolio template: most of the 
 ### Install and run locally
 
 ```bash
-git clone <your-repository-url>
-cd <repository-directory>
+git clone https://github.com/munyuaW/portfolio-2.0.git        
+cd portfolio-2.0
 npm install
 npm run dev
 ```
